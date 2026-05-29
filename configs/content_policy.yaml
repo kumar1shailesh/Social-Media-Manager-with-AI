@@ -1,0 +1,25 @@
+# Content moderation policy.
+# Applied to every generated post BEFORE the publisher sees it.
+
+version: 1
+
+banned_phrases:
+  - "buy now"           # marketing-speak the brand wants to avoid
+  - "guaranteed"        # implied guarantees create legal risk
+  - "miracle"
+  - "100% safe"
+
+banned_topics:
+  - politics
+  - religion
+  - hate
+  - violence
+  - adult content
+
+profanity:
+  block: true
+  word_list: [damn, hell, crap]   # mild list — extend to taste
+
+required:
+  must_have_cta_when_promotional: true
+  must_have_disclaimer_in: ["finance", "health", "legal"]

@@ -1,0 +1,63 @@
+# Main configuration — selects which plugins are active per category and tunes
+# runtime behavior. Override any value with env vars (see smm_ai/config.py).
+
+version: 1
+
+# ─────────────────────────────── plugin selection ───────────────────────────
+plugins:
+  llm: ollama              # ollama | openai | anthropic | mock
+  trends: csv              # csv | reddit | google_trends | mock
+  audio: csv               # csv | mock
+  publisher: dry_run       # dry_run | log | twitter | instagram | linkedin | tiktok | youtube
+  moderation: rule_based   # rule_based | mock
+  analytics: csv           # csv | mock
+
+# Safety: even if a real publisher is selected, the engine respects SMM_DRY_RUN=true.
+dry_run: true
+
+llm:
+  ollama:
+    base_url: http://localhost:11434
+    model: llama3.1:8b
+    temperature: 0.7
+  openai:
+    model: gpt-4o-mini
+    temperature: 0.7
+  anthropic:
+    model: claude-sonnet-4-5
+    temperature: 0.7
+
+data:
+  csv:
+    trends_path: ./data/sample_trends.csv
+    audio_path: ./data/sample_audio.csv
+
+# ─────────────────────────────── brand voice ────────────────────────────────
+brand:
+  name: "Acme Studio"
+  voice: "playful but professional, never sarcastic"
+  pillars: ["education", "behind the scenes", "product wins", "community spotlight"]
+  hashtags_default: ["#AcmeStudio"]
+  banned_topics: ["politics", "religion", "competitor names"]
+  emoji_policy: "tasteful — 0 to 2 per post"
+
+# ─────────────────────────────── agent settings ─────────────────────────────
+agents:
+  trend:
+    enabled: true
+    top_k: 5
+  content:
+    enabled: true
+    posts_per_trend: 3
+  publishing:
+    enabled: true
+  analytics:
+    enabled: true
+
+# ─────────────────────────────── runtime ────────────────────────────────────
+audit:
+  enabled: true
+  file: ./audit_log.jsonl
+
+reports:
+  output_dir: ./reports

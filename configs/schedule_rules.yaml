@@ -1,0 +1,31 @@
+# Heuristic optimal-time-slot rules. The scheduler picks the next slot that
+# matches the platform + day. All times are in the configured timezone.
+
+version: 1
+
+timezone: "Asia/Kolkata"
+
+slots:
+  twitter:
+    weekday: ["09:00", "12:30", "17:30"]
+    weekend: ["10:00", "14:00", "19:00"]
+  instagram:
+    weekday: ["11:00", "19:00"]
+    weekend: ["12:00", "20:00"]
+  linkedin:
+    weekday: ["08:30", "12:00", "17:00"]
+    weekend: []
+  tiktok:
+    weekday: ["18:00", "21:00"]
+    weekend: ["12:00", "21:30"]
+  youtube:
+    weekday: ["18:00"]
+    weekend: ["12:00"]
+
+# Avoid spamming the same channel
+min_minutes_between_posts:
+  twitter: 60
+  instagram: 240
+  linkedin: 720
+  tiktok: 180
+  youtube: 1440

@@ -1,0 +1,46 @@
+# Per-platform formatting rules. Used by the content engine when rendering a
+# Post for a specific platform.
+
+version: 1
+
+platforms:
+  twitter:
+    aliases: [x]
+    char_limit: 280
+    hashtag_limit: 3
+    include_link: true
+    media: optional
+    tone: punchy
+    line_breaks: minimal
+
+  instagram:
+    char_limit: 2200
+    hashtag_limit: 30
+    include_link: false           # captions can't be tappable links
+    media: required
+    tone: visual, vibrant
+    line_breaks: paragraph
+
+  linkedin:
+    char_limit: 3000
+    hashtag_limit: 5
+    include_link: true
+    media: optional
+    tone: thoughtful, professional
+    line_breaks: paragraph
+
+  tiktok:
+    char_limit: 2200
+    hashtag_limit: 5
+    include_link: false
+    media: required
+    tone: hooky first line, conversational
+    line_breaks: minimal
+
+  youtube:
+    char_limit: 5000
+    hashtag_limit: 15
+    include_link: true
+    media: required
+    tone: descriptive, SEO-aware
+    line_breaks: paragraph

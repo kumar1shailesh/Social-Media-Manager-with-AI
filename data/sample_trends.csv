@@ -1,0 +1,8 @@
+trend_id,title,summary,source,score,keywords,timestamp,region
+TR-001,AI coding agents go mainstream,Devs ship more with autonomous coding assistants,community,0.93,ai;agents;developers;coding,2026-05-29T08:00:00,global
+TR-002,Retro film look on smartphones,Vintage filters and grain are everywhere on Reels,community,0.87,film;retro;design;mobile,2026-05-29T08:30:00,global
+TR-003,Home espresso obsession,Manual brewing growing 40% YoY,community,0.71,coffee;espresso;home,2026-05-28T09:00:00,global
+TR-004,Pickleball gear unboxings,Fastest growing sport content niche,community,0.66,sports;pickleball;gear,2026-05-28T10:00:00,global
+TR-005,Low-stakes outdoor microhabits,5-minute outdoor breaks reshape work-from-home,community,0.74,wellness;outdoors;productivity,2026-05-29T11:00:00,global
+TR-006,Korean street food world tour,Tteokbokki and corn dog reviews dominate,community,0.69,food;korean;reviews,2026-05-29T12:00:00,global
+TR-007,Politics commentary battle,Heated debate cycle on the platform,news,0.95,politics;news,2026-05-29T13:00:00,global

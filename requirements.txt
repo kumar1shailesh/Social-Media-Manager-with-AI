@@ -1,0 +1,23 @@
+# API + CLI
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+pydantic>=2.9.0
+pydantic-settings>=2.6.0
+typer>=0.13.0
+rich>=13.9.0
+
+# Config
+pyyaml>=6.0.2
+
+# HTTP (lazy-used by Ollama / trend / publisher plugins)
+httpx>=0.27.0
+
+# Optional providers — all imports are lazy so installation is not required:
+#   pytrends>=4.9.2          # google trends
+#   praw>=7.7.1              # reddit
+#   tweepy>=4.14.0           # twitter/x
+#   instagrapi>=2.1.0        # instagram (3rd-party)
+#   feedparser>=6.0.10       # rss feeds for trends
+
+# Dev / test
+pytest>=8.3.0

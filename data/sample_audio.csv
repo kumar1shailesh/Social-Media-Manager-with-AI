@@ -1,0 +1,7 @@
+track_id,title,artist,duration_sec,source,score,mood,licensed
+A-001,Sunset Drive,Indie Pop Collective,30,royalty_free,0.93,upbeat;summer,true
+A-002,Tokyo Late Bus,City Pop Co,45,royalty_free,0.86,chill;nostalgic,true
+A-003,Kettle Boil,Lo-Fi Workshop,60,royalty_free,0.74,chill;study,true
+A-004,Sneaker Drop,Hype Beats,30,royalty_free,0.68,hype;fashion,true
+A-005,Morning Coffee,Acoustic Trio,40,royalty_free,0.71,chill;cozy,true
+A-006,Skyline Loop,EDM Producer,30,royalty_free,0.65,hype;upbeat,true
